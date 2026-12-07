@@ -7,7 +7,7 @@ Press **F9** in game to get full control over her Live2D model.
 
 <p>
   <img src="docs/panel.jpg" width="49%">
-  <img src="docs/wave.gif" width="27%">
+  <img src="docs/wave.gif" width="26%">
 </p>
 <p>
   <img src="docs/dance.gif" height="300">
