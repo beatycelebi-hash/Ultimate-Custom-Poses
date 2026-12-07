@@ -1,0 +1,5 @@
+DATA_NAME="Ultimate Custom Poses"
+MSG_CHOOSE="Where is the game? Choose My Dystopian Robot Girlfriend.app"
+MSG_NOTMONO="This is not the right version of the game: Ultimate Custom Poses only works with the Mac version of My Dystopian Robot Girlfriend (it has Contents/Resources/Data/Managed/GameAssembly.dll). Run me again and pick the right app."
+APP_NAME="MDRG with Ultimate Custom Poses"
+README_NAME="README.txt"

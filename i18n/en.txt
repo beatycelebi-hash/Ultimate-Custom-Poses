@@ -1,0 +1,471 @@
+No text
+Speech bubble
+Thought bubble
+Bottom caption
+Hi!
+Nya~
+Meow?
+Master~
+I miss you...
+Oops!
+Hm?
+Love you <3
+Don't look!
+Beep-boop
+I'm busy
+More!
+No model on screen
+Stickers 
+Sticker pack ready: 
+ pcs — folder «
+Couldn't find the game's bubble
+The game's bubble didn't respond
+Click and type. Enter — done, Cmd+V — paste.
+What will she say (in her own in-game bubble):
+(type a line or pick one below)
+Clear
+Clear the text
+Say this line
+Say it!
+Show the text in the game's bubble
+Remove bubble
+Hide the bubble
+The bubble stays on screen — it shows up in screenshots and GIFs.\nF10 hides the game's interface but keeps the bubble.
+She's alive:
+Lips when talking: ON
+Lips when talking: off
+While the bubble is typing, her mouth moves with the letters
+Talks on her own: ON
+Talks on her own: off
+If you do nothing for a while she'll say something, yawn or stretch. Sleepy at night.
+Telegram sticker pack: every emotion, head and shoulders, 512 px, transparent background.
+Making stickers…
+Make sticker pack
+The camera zooms in on her face and she shows every emotion in turn. Don't touch the game for ~10 seconds.
+Outline: on
+Outline: off
+White outline around each sticker, as usual on Telegram
+With bubble: on
+With bubble: off
+If the game's bubble is showing, include it on the stickers
+Meme caption at the bottom (white letters with outline):
+(empty — no caption)
+Remove caption
+Smaller
+size x
+Bigger
+transparent
+white
+black
+chroma key
+burgundy
+pink
+Dance
+Sways her hips smoothly at ~100 BPM, head and shoulders follow
+Dance with arms
+Arms go up in turn, hips on the beat
+Rock!
+Headbangs to the beat and throws the horns
+Sway
+Slowly shifts her weight and sways her hips
+Nods «yes»
+Nods her head
+Shakes «no»
+Shakes her head
+Waves
+Raises her right hand and waves
+Wags tail
+Tail wags in a wave from base to tip
+Ear twitches
+Ears twitch now and then, like a cat's
+Dozing off
+Nods off: eyes close, head drops — and she jolts awake
+Deep breaths
+Deep inhale — chest and shoulders rise, head tilts back; slower exhale
+Swings a leg
+Moves her left leg out and back (visible in short outfits)
+Shifting
+Shifts weight from leg to leg, body and head follow
+Little steps
+Steps to the sides in turn — one leg, then the other
+Blinks a lot
+Flutters her eyelashes
+Giggles
+Shakes with laughter
+Looks around
+Looks from side to side
+Calm
+Upright
+Falls
+Roulette: 
+No pose #
+ — save it on the «My poses» tab
+Camera not found
+Photo mode: wheel — zoom, right mouse button — move
+Camera is back in place
+ burst 
+Burst of 
+ shots ready
+GIF: no frames
+Saving GIF (
+ frames)…
+Couldn't save the GIF
+GIF saved: 
+ frames)
+Follows cursor: ON
+Follow the cursor
+Eyes and head turn to follow the mouse pointer
+Watching the cursor
+Not following anymore
+Smooth transitions: ON
+Smooth transitions: off
+Emotions and poses flow into each other instead of jumping
+Slower
+speed x
+Faster
+Looping animations (you can turn on several):
+ (click — turn off)
+Stop all animations
+Turn off all animations and cursor following
+Animations stopped
+Slideshow: stop
+Pose slideshow
+Cycles through your saved poses (or random ones if you have none) with smooth transitions
+Slideshow: every 
+ s
+Change pose every:
+Tail (if worn):
+Tail — alive again
+Legs (visible in short outfits):
+Figure (only while the game runs with the mod):
+Give back to the game (physics)
+As in game
+Give back to the game
+Camera:
+Photo mode: ON
+Photo mode
+Mouse wheel — zoom, right button (or arrows) — move the frame
+Zoom in +
+Zoom closer
+Zoom out -
+Zoom farther
+Reset camera
+Put the camera back
+Zoom x
+. Wheel — zoom, right button / arrows — move.
+Shot:
+Timer 3 s
+Shot in 3 seconds (time to close the panel and set things up)
+Timer 10 s
+Shot in 10 seconds
+Burst x5
+5 shots in a row — handy with animations, pick the best later
+Quality x
+x1 = screen size, x2/x3 = 2–3 times more pixels
+Background for «PNG without background»: 
+Click to change: transparent, white, black, chroma key, burgundy, pink
+Open screenshots folder
+Desktop → «MDRG Screenshots»
+Animated GIF (turn on an animation on the «Animate» tab):
+Record 
+ seconds. The panel hides while recording.
+Size 
+GIF size along the longer side: 360 / 480 / 720 px
+Boomerang: ON (forward-back)
+Boomerang: off
+The GIF plays forward, then backward — a loop with no jump at the end
+Tip: F10 hides the game's buttons — then GIFs and shots\nshow only her and the room. The GIF captures the area around her.
+Oh, you're back!
+Welcome back!
+Finally!
+I missed you~
+So booooring…
+Are you there?
+Meow.
+Wanna play?
+Beep-boop. Awaiting orders.
+Hm-hm-hm~
+What are you thinking about?
+Pay attention to me!
+Can I get headpats?
+It's late already…
+*yawns*
+Let's go to bed?
+My eyes are closing…
+Mrr… sleepy…
+Good morning!
+Coffee?
+*stretches*
+Morning… 5 more minutes…
+Add at least 2 poses to the animation («+ frame» button)
+Animation of 
+ poses: loop 
+Animator: press «+ frame» on poses in order — she'll move smoothly between them.
+(no frames yet)
+ s)
+Frames: 
+■ Stop
+▶ Play
+Start/stop the looping animation (speed — on the «Animate» tab)
+Animation stopped
+Remove frame
+Remove the last frame
+Holds 
+How long she stays in each pose: 0 / 0.3 / 0.6 / 1 / 2 s
+Transition 
+How long each transition between poses lasts: 0.4 / 0.8 / 1.2 / 2 / 3 s
+Loop GIF
+Record exactly one loop of the animation as a GIF — a perfect loop
+ animation
+Desktop/MDRG Screenshots
+Ultimate Custom Poses: F9 — panel, F10 — hide interface, F12 — screenshot
+ no background
+Saved: 
+Couldn't save the screenshot
+Couldn't find a camera for the shot
+Interface shown
+Interface hidden — F10 to bring it back
+ Pose 
+Loaded: 
+Ultimate Custom Poses   (F9 — hide, drag by this bar)
+Expand panel
+Collapse to mini panel (the most useful buttons)
+Make panel smaller
+Make panel bigger
+Close panel (F9)
+Presets
+Sliders
+Animate
+Speech
+Photo/GIF
+My poses
+More
+Screenshot (F12)
+Screenshot without the panel. Folder «MDRG Screenshots» on the Desktop.
+Screenshot quality: x1 = screen size, x2/x3 = 2–3 times more pixels
+PNG no background
+Just the character, transparent background — for wallpapers, avatars, stickers.
+Show UI
+Hide UI (F10)
+Hide the game's buttons for a clean shot
+Release all
+Give control back to the game: the character moves on her own again
+Everything released
+No active model — go to a room or scene with her.
+Hover over a button or slider — a hint will appear here.
+Screenshot
+No background
+PNG with just her
+Hide UI
+GIF 5 s
+Record 5 seconds
+Expand
+Back to the full panel
+Emotions (face):
+Poses (head, body, arms):
+The emotion will freeze on her face. 
+The pose will freeze. 
+You can fine-tune it on the «Sliders» tab.
+Face — alive again
+Body — alive again
+Release only 
+the face (blinking and the game's emotions come back)
+the pose (the body moves on its own again)
+Face released
+Pose released
+Freeze as it is
+Lock the current position of the whole body and face
+Frozen as it is
+Roulette: random!
+Random emotion + random pose
+Emotion and pose combine.\nFrozen parameters: 
+Frozen
+* = frozen. Click to freeze/release this parameter.
+Nothing is frozen
+No parameters in this group
+ of 
+, wheel — scroll
+Double-click a slider — default value
+Group: defaults
+Reset every parameter in this group to its default value
+Group: release
+Give this group's parameters back to the game
+Save current pose
+Saves everything frozen (or the whole current pose if nothing is frozen)
+Open poses folder
+Poses are plain text files — you can rename them or share them
+No saved poses for «
+» yet.\nSet up a pose and press «Save current pose».
++ frame
+Add this pose to the animator (below)
+Click — load. Or in game: Shift+
+Click — load this pose
+Sure?
+Delete
+Click again to delete
+Delete the pose file (asks again)
+Deleted: 
+Wheel — scroll (
+ poses). 
+Shift+1…9 — quickly switch to the pose with that number.
+Face
+Eyes/brows
+Head/body
+Arms/legs
+Clothes
+Figure
+Ears/tail
+Service
+Mouth: open
+0 = closed, 1 = open; above 1 — tongue out, below 0 — pressed lips
+Mouth: smile/sad
++1 = smile, -1 = corners down
+Tongue: left/right
+Works when the tongue is out (mouth > 1)
+Tongue: up/down
+Saliva
+0 = no, 1 = yes
+Blush
+0 = none, 1 = light, 2 = strong
+Finger at mouth: on
+1 = finger at the lips (a flirty gesture)
+Finger at mouth: position
+Moves the finger along the lips
+Eyes: open
+0 = open, -0.4 = half-closed (sultry/sleepy look), -0.6 and below = closed
+Eyes: happy (^^)
+-1 = arc eyes ^^ (closed with joy); plus is barely visible
+Left eye: shock/squint
++1 = wide open, -1 = shut (wink)
+Right eye: shock/squint
+Iris: size
++ = bigger, - = smaller
+Hearts in eyes
+0 = none, 1 = hearts
+Left pupil: left/right
+Gaze direction
+Left pupil: up/down
+Right pupil: left/right
+Right pupil: up/down
+Left brow: height
++ = raised, - = lowered
+Right brow: height
+Left brow: tilt
+Brow angle
+Right brow: tilt
+Left brow: emotion
+Brow shape. Brows are mostly hidden by bangs — the effect is weak
+Right brow: emotion
+Head: turn
+Turns the head left/right (slightly)
+Head: up/down
++ = chin up, - = chin down
+Head: tilt sideways
+Tilts the head toward the shoulder — the most noticeable pose parameter
+Body: turn
+Turns the torso — barely visible in this scene
+Body: up/down
+Leans the torso — barely visible in this scene
+Body: tilt (careful!)
+Rotates the WHOLE figure — beyond ±0.1 she «falls»
+Chest: shift
+Shifts the chest left/right
+Left arm: raise
+0 = down, 1 = raised
+Left arm: rotate
+Barely visible
+Left arm: gesture
+With the arm raised: 1 = finger up, 2 = palm (wave), 3 = «horns»
+Right arm: raise
+Right arm: rotate
+Right arm: gesture
+Left leg: sideways
++1 = move outward, -1 = slightly inward (toward the other leg)
+Right leg: sideways
+-1 = move outward, +1 = slightly inward (the right leg's sign is reversed!)
+Shirt on
+Usually set by the game itself
+Bra on
+Panties on
+Skirt on
+Hoodie on
+Pants on
+Dress on
+Skirt lifted
+0 = no, 1 = yes
+Panties: shift
+Moves the panties to the side
+Left shoe on
+Right shoe on
+Breast size
+- smaller / + bigger
+Butt size
+Thighs
+- thinner / + thicker
+Calves
+Foot length
+- shorter / + longer
+Foot width
+- narrower / + wider
+Left ear
+Ear tilt
+Right ear
+Ears: twitch
+Ear physics
+Tail: wag
+Tail physics
+Tail: segment 
+Tail bend, ±45°
+A game service parameter (physics/interactions). Usually no need to touch it.
+Emotion
+Pose
+Tail
+Legs
+Smile
+Joy ^^
+Wink
+Sly
+Embarrassed
+Surprised
+Angry
+Sad
+In love
+Sleepy
+Eyes closed
+Teasing
+Shock
+Head tilt
+Tilt (other)
+Chin up
+Head down
+Turned away
+Waves both
+Horns (rock)
+Points up
+Hands up
+Hip left
+Hip right
+Flirty
+Stretching
+S-curve
+Falls :D
+Straight
+Hook
+«?» shape
+Ring
+S-snake
+Wave
+Pointing up
+Lowered
+Petite
+Curvy
+Hourglass
+Athletic
+Legs straight
+A bit wider
+Wide apart
+Legs together
+Left leg out
+Right leg out
+Weight on left
+Weight on right
