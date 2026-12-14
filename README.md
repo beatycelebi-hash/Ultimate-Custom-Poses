@@ -3,7 +3,7 @@
 A pose, animation and photo mod for **My Dystopian Robot Girlfriend** on **Mac**.
 Press **F9** in game to get full control over her Live2D model.
 
-*by BadOwlWitch* · English · [Русский](#русский) · [Українська](#українська)
+*by BadOwlWitch* · English · [Русский](#русский) · [Українська](#українська) · [Português (Brasil)](#português-brasil)
 
 <p>
   <img src="docs/panel.jpg" width="49%">
@@ -25,7 +25,7 @@ Press **F9** in game to get full control over her Live2D model.
 
 ## Download and install
 
-1. Download the zip for your language from **[Releases](../../releases)**: EN, RU or UK.
+1. Download the zip for your language from **[Releases](../../releases)**: EN, RU, UK or PT-BR.
 2. Unzip it, right-click **MDRG with Ultimate Custom Poses** and choose **Open**. You only need to do this the first time, because the mod isn't signed by Apple.
 3. Always start the game through this launcher, then press **F9**.
 
@@ -44,8 +44,8 @@ You need the game installed in `~/Applications` and the .NET SDK (`brew install 
 
 ```bash
 ./build.sh          # dist/MacTools.dll (Russian UI)
-./build.sh en       # dist/en/ (en | ru | uk)
-./package.sh        # packages/UltimateCustomPoses-{RU,EN,UK}.zip
+./build.sh en       # dist/en/ (en | ru | uk | pt-br)
+./package.sh        # packages/UltimateCustomPoses-{RU,EN,UK,PT-BR}.zip
 ```
 
 `src/loader.c` is a small native loader injected with `DYLD_INSERT_LIBRARIES`. It starts the C# part of the mod inside the game's Mono runtime. Translations are in `i18n/`.
@@ -73,6 +73,17 @@ You need the game installed in `~/Applications` and the .NET SDK (`brew install 
 3. Запускай гру лише через цей ярлик, а в грі натисни **F9**.
 
 Збереження мод не чіпає.
+
+## Português (Brasil)
+
+Mod para a versão Mac de **My Dystopian Robot Girlfriend**: poses, emoções, animações, falas com sincronização labial, fotos sem fundo, GIFs e figurinhas.
+
+**Instalação:**
+1. Baixe o arquivo PT-BR em **[Releases](../../releases)** e descompacte.
+2. Clique com o botão direito em «MDRG com Ultimate Custom Poses» e escolha «Abrir».
+3. Inicie o jogo sempre por este atalho e pressione **F9** no jogo.
+
+Seus saves não são alterados.
 
 ---
 

@@ -1,9 +1,9 @@
 #!/bin/bash
-# Builds the three language packages: packages/MacTools-MDRG-<LANG>.zip
+# Builds the four language packages: packages/UltimateCustomPoses-<LANG>.zip
 set -e
 P="$(cd "$(dirname "$0")" && pwd)"
 mkdir -p "$P/packages"
-for L in ru en uk; do
+for L in ru en uk pt-br; do
   "$P/build.sh" "$L" | tail -1
   source "$P/pack/$L/strings.sh"
   ST="$P/obj/stage-$L"; rm -rf "$ST"; mkdir -p "$ST"

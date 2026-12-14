@@ -1,0 +1,471 @@
+Sem texto
+Balão de fala
+Balão de pensamento
+Legenda inferior
+Oi!
+Nya~
+Miau?
+Mestre~
+Saudades...
+Ops!
+Hm?
+Te amo <3
+Não olha!
+Bip-bop
+Estou ocupada
+Mais!
+Sem modelo na tela
+Figurinhas 
+Pacote de figurinhas pronto: 
+ unid. — pasta «
+Não foi possível achar o balão do jogo
+O balão do jogo não respondeu
+Clique e digite. Enter — pronto, Cmd+V — colar.
+O que ela vai dizer (no balão do próprio jogo):
+(digite uma fala ou escolha abaixo)
+Limpar
+Limpar o texto
+Dizer esta fala
+Dizer!
+Mostrar o texto no balão do jogo
+Remover balão
+Ocultar o balão
+O balão fica na tela — aparece em capturas e GIFs.\nF10 oculta a interface do jogo, mas mantém o balão.
+Ela está viva:
+Lábios ao falar: SIM
+Lábios ao falar: não
+Enquanto o balão digita, a boca dela se move com as letras
+Fala sozinha: SIM
+Fala sozinha: não
+Se você não fizer nada por um tempo, ela fala algo, boceja ou se espreguiça. Sonolenta à noite.
+Pacote de figurinhas do Telegram: todas as emoções, cabeça e ombros, 512 px, fundo transparente.
+Criando figurinhas…
+Criar pacote de figurinhas
+A câmera dá zoom no rosto dela e ela mostra cada emoção por vez. Não mexa no jogo por ~10 segundos.
+Contorno: sim
+Contorno: não
+Contorno branco ao redor de cada figurinha, como no Telegram
+Com balão: sim
+Com balão: não
+Se o balão do jogo estiver visível, inclui-lo nas figurinhas
+Legenda de meme embaixo (letras brancas com contorno):
+(vazio — sem legenda)
+Remover legenda
+Menor
+tam. x
+Maior
+transparente
+branco
+preto
+chroma key
+bordô
+rosa
+Dança
+Balança o quadril suavemente a ~100 BPM, cabeça e ombros acompanham
+Dança com braços
+Braços sobem alternadamente, quadril no ritmo
+Rock!
+Bate cabeça no ritmo e faz o sinal do rock
+Balanço
+Transfere o peso devagar e balança o quadril
+Acena «sim»
+Acena com a cabeça
+Faz «não»
+Balança a cabeça negando
+Acena
+Levanta a mão direita e acena
+Abana a cauda
+A cauda abana em onda da base até a ponta
+Orelhas mexem
+As orelhas se mexem de vez em quando, como as de um gato
+Cochilando
+Cochila: olhos fecham, cabeça cai — e ela acorda no susto
+Respira fundo
+Inspiração profunda — peito e ombros sobem, cabeça inclina para trás; expiração lenta
+Balança a perna
+Move a perna esquerda para fora e para trás (visível em roupas curtas)
+Trocando peso
+Transfere o peso de uma perna para outra, corpo e cabeça acompanham
+Passinhos
+Dá passos para os lados alternadamente — uma perna, depois a outra
+Pisca muito
+Bate os cílios rapidamente
+Risadinha
+Treme de rir
+Olha ao redor
+Olha de um lado para o outro
+Calma
+Em pé
+Cai
+Roleta: 
+Sem pose #
+ — salve na aba «Minhas poses»
+Câmera não encontrada
+Modo foto: roda — zoom, botão direito — mover
+Câmera de volta ao lugar
+ rajada 
+Rajada de 
+ fotos pronta
+GIF: sem quadros
+Salvando GIF (
+ quadros)…
+Não foi possível salvar o GIF
+GIF salvo: 
+ quadros)
+Segue o cursor: SIM
+Seguir o cursor
+Olhos e cabeça viram para seguir o ponteiro do mouse
+Olhando para o cursor
+Não segue mais
+Transições suaves: SIM
+Transições suaves: não
+Emoções e poses fluem suavemente em vez de pular
+Mais devagar
+vel. x
+Mais rápido
+Animações em loop (pode ativar várias):
+ (clique — desligar)
+Parar todas as animações
+Desligar todas as animações e o seguimento do cursor
+Animações paradas
+Apresentação: parar
+Apresentação de poses
+Alterna entre suas poses salvas (ou aleatórias se não houver) com transições suaves
+Apresentação: a cada 
+ s
+Trocar pose a cada:
+Cauda (se estiver usando):
+Cauda — viva de novo
+Pernas (visíveis em roupas curtas):
+Corpo (só enquanto o jogo roda com o mod):
+Devolver ao jogo (física)
+Como no jogo
+Devolver ao jogo
+Câmera:
+Modo foto: SIM
+Modo foto
+Roda do mouse — zoom, botão direito (ou setas) — mover o enquadramento
+Aproximar +
+Dar zoom
+Afastar -
+Tirar zoom
+Resetar câmera
+Voltar câmera ao normal
+Zoom x
+. Roda — zoom, botão direito / setas — mover.
+Captura:
+Timer 3 s
+Captura em 3 segundos (tempo para fechar o painel e arrumar tudo)
+Timer 10 s
+Captura em 10 segundos
+Rajada x5
+5 fotos seguidas — útil com animações, escolha a melhor depois
+Qualidade x
+x1 = tamanho da tela, x2/x3 = 2–3 vezes mais pixels
+Fundo para «PNG sem fundo»: 
+Clique para mudar: transparente, branco, preto, chroma key, bordô, rosa
+Abrir pasta de capturas
+Mesa → «MDRG Screenshots»
+GIF animado (ative uma animação na aba «Animar»):
+Gravar 
+ segundos. O painel se oculta durante a gravação.
+Tamanho 
+Tamanho do GIF no lado maior: 360 / 480 / 720 px
+Bumerangue: SIM (ida e volta)
+Bumerangue: não
+O GIF toca para frente e depois para trás — um loop sem corte no final
+Dica: F10 oculta os botões do jogo — assim GIFs e fotos\nmostram só ela e o quarto. O GIF captura a área ao redor dela.
+Ah, você voltou!
+Bem-vindo de volta!
+Finalmente!
+Senti sua falta~
+Que tédiooo…
+Você está aí?
+Miau.
+Quer brincar?
+Bip-bop. Aguardando ordens.
+Hm-hm-hm~
+No que está pensando?
+Presta atenção em mim!
+Posso ganhar cafuné?
+Já está tarde…
+*boceja*
+Vamos dormir?
+Meus olhos estão fechando…
+Mrr… com sono…
+Bom dia!
+Café?
+*se espreguiça*
+Bom dia… mais 5 minutinhos…
+Adicione pelo menos 2 poses à animação (botão «+ quadro»)
+Animação de 
+ poses: loop 
+Animador: clique em «+ quadro» nas poses em ordem — ela se moverá suavemente entre elas.
+(sem quadros ainda)
+ s)
+Quadros: 
+■ Parar
+▶ Tocar
+Iniciar/parar a animação em loop (velocidade — na aba «Animar»)
+Animação parada
+Remover quadro
+Remover o último quadro
+Pausa 
+Quanto tempo ela fica em cada pose: 0 / 0.3 / 0.6 / 1 / 2 s
+Transição 
+Quanto tempo dura cada transição entre poses: 0.4 / 0.8 / 1.2 / 2 / 3 s
+GIF em loop
+Grava exatamente um ciclo da animação em GIF — um loop perfeito
+ animação
+Mesa/MDRG Screenshots
+Ultimate Custom Poses: F9 — painel, F10 — ocultar interface, F12 — captura
+ sem fundo
+Salvo: 
+Não foi possível salvar a captura
+Não foi possível achar uma câmera para a captura
+Interface exibida
+Interface oculta — F10 para trazer de volta
+ Pose 
+Carregada: 
+Ultimate Custom Poses   (F9 — ocultar, arraste por esta barra)
+Expandir painel
+Recolher para minipainel (botões mais úteis)
+Diminuir painel
+Aumentar painel
+Fechar painel (F9)
+Presets
+Controles
+Animar
+Fala
+Foto/GIF
+Minhas poses
+Mais
+Captura (F12)
+Captura sem o painel. Pasta «MDRG Screenshots» na Mesa.
+Qualidade da captura: x1 = tamanho da tela, x2/x3 = 2–3 vezes mais pixels
+PNG sem fundo
+Apenas a personagem, fundo transparente — para papéis de parede, avatares, figurinhas.
+Mostrar UI
+Ocultar UI (F10)
+Ocultar os botões do jogo para uma captura limpa
+Soltar tudo
+Devolver o controle ao jogo: a personagem volta a se mover sozinha
+Tudo solto
+Nenhum modelo ativo — vá para um quarto ou cena com ela.
+Passe o mouse sobre um botão ou controle — uma dica aparecerá aqui.
+Captura
+Sem fundo
+PNG só dela
+Ocultar UI
+GIF 5 s
+Gravar 5 segundos
+Expandir
+Voltar ao painel completo
+Emoções (rosto):
+Poses (cabeça, corpo, braços):
+A emoção ficará travada no rosto dela. 
+A pose ficará travada. 
+Você pode ajustar fino na aba «Controles».
+Rosto — vivo de novo
+Corpo — vivo de novo
+Soltar apenas 
+o rosto (piscar e emoções do jogo voltam)
+a pose (o corpo volta a se mover sozinho)
+Rosto solto
+Pose solta
+Travar como está
+Travar a posição atual de todo o corpo e rosto
+Travado como está
+Roleta: aleatório!
+Emoção aleatória + pose aleatória
+Emoção e pose se combinam.\nParâmetros travados: 
+Travado
+* = travado. Clique para travar/soltar este parâmetro.
+Nada está travado
+Sem parâmetros neste grupo
+ de 
+, roda — rolar
+Clique duplo em um controle — valor padrão
+Grupo: padrões
+Resetar todos os parâmetros deste grupo para o valor padrão
+Grupo: soltar
+Devolver os parâmetros deste grupo ao jogo
+Salvar pose atual
+Salva tudo o que estiver travado (ou toda a pose atual se nada estiver travado)
+Abrir pasta de poses
+Poses são arquivos de texto simples — você pode renomeá-los ou compartilhá-los
+Ainda não há poses salvas para «
+».\nMonte uma pose e clique em «Salvar pose atual».
++ quadro
+Adicionar esta pose ao animador (abaixo)
+Clique — carregar. Ou no jogo: Shift+
+Clique — carregar esta pose
+Certeza?
+Excluir
+Clique novamente para excluir
+Excluir o arquivo da pose (pergunta antes)
+Excluído: 
+Roda — rolar (
+ poses). 
+Shift+1…9 — troca rapidamente para a pose com esse número.
+Rosto
+Olhos/sobrancelhas
+Cabeça/corpo
+Braços/pernas
+Roupas
+Corpo
+Orelhas/cauda
+Serviço
+Boca: aberta
+0 = fechada, 1 = aberta; acima de 1 — língua para fora, abaixo de 0 — lábios apertados
+Boca: sorriso/triste
++1 = sorriso, -1 = cantos para baixo
+Língua: esq./dir.
+Funciona quando a língua está para fora (boca > 1)
+Língua: cima/baixo
+Saliva
+0 = não, 1 = sim
+Rubor
+0 = nenhum, 1 = leve, 2 = forte
+Dedo na boca: ativar
+1 = dedo nos lábios (gesto sedutor)
+Dedo na boca: posição
+Move o dedo ao longo dos lábios
+Olhos: abertos
+0 = abertos, -0.4 = semicerrados (olhar sonolento/sedutor), -0.6 ou menos = fechados
+Olhos: felizes (^^)
+-1 = olhos em arco ^^ (fechados de alegria); positivo quase não aparece
+Olho esq.: choque/apertar
++1 = bem aberto, -1 = fechado (piscadela)
+Olho dir.: choque/apertar
+Íris: tamanho
++ = maior, - = menor
+Corações nos olhos
+0 = nenhum, 1 = corações
+Pupila esq.: esq./dir.
+Direção do olhar
+Pupila esq.: cima/baixo
+Pupila dir.: esq./dir.
+Pupila dir.: cima/baixo
+Sobranc. esq.: altura
++ = levantada, - = abaixada
+Sobranc. dir.: altura
+Sobranc. esq.: inclinação
+Ângulo da sobrancelha
+Sobranc. dir.: inclinação
+Sobranc. esq.: emoção
+Formato da sobrancelha. A franja cobre quase tudo — efeito sutil
+Sobranc. dir.: emoção
+Cabeça: giro
+Vira a cabeça para a esquerda/direita (levemente)
+Cabeça: cima/baixo
++ = queixo para cima, - = queixo para baixo
+Cabeça: inclinar lado
+Inclina a cabeça para o ombro — o parâmetro de pose mais perceptível
+Corpo: giro
+Vira o tronco — quase imperceptível nesta cena
+Corpo: cima/baixo
+Inclina o tronco — quase imperceptível nesta cena
+Corpo: inclinar (cuidado!)
+Gira o corpo INTEIRO — além de ±0.1 ela «cai»
+Peito: deslocar
+Desloca o peito para a esquerda/direita
+Braço esq.: levantar
+0 = abaixado, 1 = levantado
+Braço esq.: girar
+Quase imperceptível
+Braço esq.: gesto
+Com o braço levantado: 1 = dedo para cima, 2 = palma (aceno), 3 = «chifres»
+Braço dir.: levantar
+Braço dir.: girar
+Braço dir.: gesto
+Perna esq.: para o lado
++1 = afastar, -1 = leve para dentro (em direção à outra perna)
+Perna dir.: para o lado
+-1 = afastar, +1 = leve para dentro (o sinal da perna direita é invertido!)
+Camisa ligada
+Geralmente definido pelo próprio jogo
+Sutiã ligado
+Calcinha ligada
+Saia ligada
+Moletom ligado
+Calça ligada
+Vestido ligado
+Saia levantada
+0 = não, 1 = sim
+Calcinha: deslocar
+Desloca a calcinha para o lado
+Sapato esq. ligado
+Sapato dir. ligado
+Tamanho dos seios
+- menor / + maior
+Tamanho do bumbum
+Coxas
+- mais finas / + mais grossas
+Panturrilhas
+Comprimento do pé
+- mais curto / + mais longo
+Largura do pé
+- mais estreito / + mais largo
+Orelha esquerda
+Inclinação da orelha
+Orelha direita
+Orelhas: mexer
+Física da orelha
+Cauda: abanar
+Física da cauda
+Cauda: segmento 
+Curvatura da cauda, ±45°
+Parâmetro de serviço do jogo (física/interações). Normalmente não precisa mexer.
+Emoção
+Pose
+Cauda
+Pernas
+Sorriso
+Alegria ^^
+Piscadela
+Maliciosa
+Envergonhada
+Surpresa
+Brava
+Triste
+Apaixonada
+Sonolenta
+Olhos fechados
+Provocando
+Choque
+Cabeça inclinada
+Inclinar (outro)
+Queixo acima
+Cabeça baixa
+Virada
+Acena com duas
+Chifres (rock)
+Aponta cima
+Mãos para cima
+Quadril esq.
+Quadril dir.
+Sedutora
+Espreguiçando
+Curva em S
+Cai :D
+Reta
+Gancho
+Formato «?»
+Anel
+Cobra em S
+Onda
+Apontando cima
+Abaixada
+Delicada
+Curvilínea
+Ampulheta
+Atlética
+Pernas retas
+Um pouco aberta
+Bem aberta
+Pernas juntas
+Perna esq. fora
+Perna dir. fora
+Peso na esq.
+Peso na dir.

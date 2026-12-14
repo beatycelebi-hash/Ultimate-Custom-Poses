@@ -1,7 +1,7 @@
 #!/bin/bash
 # Builds MacTools.dll against the game's own (stripped) assemblies + the native loader.
 #   ./build.sh          -> dist/MacTools.dll (Russian, used by the local launcher)
-#   ./build.sh en|uk|ru -> dist/<lang>/MacTools.dll (translation from i18n/<lang>.json)
+#   ./build.sh en|uk|ru|pt-br -> dist/<lang>/MacTools.dll (translation from i18n/<lang>.txt)
 set -e
 P="$(cd "$(dirname "$0")" && pwd)"
 LANG_ID="${1:-ru}"
